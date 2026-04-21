@@ -3,7 +3,8 @@ from telegram import Update, ReplyKeyboardMarkup
 from telegram.ext import Application, CommandHandler, MessageHandler, ContextTypes, filters
 
 # 🔑 ДАННЫЕ
-TOKEN = "8630766796:AAGxNwqYtWtueBg_iBkhhN1CHiJLbX3ny90"
+import os
+TOKEN = os.getenv("TOKEN")
 ADMIN_ID = 5243046824
 
 # 📢 IQANAT
